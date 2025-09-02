@@ -1,0 +1,220 @@
+.root {
+    -fx-background-color: #F8F6F1;
+    -fx-font-family: 'Segoe UI';
+}
+
+.sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.logo {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.menu-item {
+    -fx-cursor: hand;
+}
+
+.menu-item Label {
+    -fx-font-size: 14px;
+}
+
+.user-initial {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 15px;
+    -fx-background-radius: 50%;
+}
+
+.main-content {
+    -fx-padding: 30px;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666666;
+}
+
+.search-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px 10px;
+}
+
+.search-bar .text-field {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+}
+
+.feirante-card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 8px;
+    -fx-padding: 20px;
+    -fx-spacing: 10px;
+    -fx-pref-width: 350px;
+}
+
+.feirante-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.feirante-cgm, .feirante-info {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
+
+.feiras-container {
+    -fx-spacing: 5px;
+}
+
+.feira-tag {
+    -fx-background-color: #EFEFEF;
+    -fx-padding: 5px 10px;
+    -fx-background-radius: 15px;
+    -fx-font-size: 12px;
+}
+
+.contact-button {
+    -fx-background-color: #4CAF50; /* Green */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 20px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.contact-button:hover {
+    -fx-background-color: #45a049; /* Darker green on hover */
+}
+
+/* ... Estilos anteriores ... */
+
+.add-button {
+    -fx-background-color: #333333;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+}
+
+/* --- Estilos da Tabela --- */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-border-color: #E0E0E0;
+    -fx-border-radius: 8px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F8F6F1;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #E0E0E0 transparent;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #666666;
+}
+
+.table-view .table-cell {
+    -fx-border-color: transparent transparent #E0E0E0 transparent;
+    -fx-padding: 15px;
+}
+
+.table-view .menu-button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+/* --- Estilos do Modal --- */
+.modal-dialog {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8px;
+    -fx-padding: 30px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0.5, 0, 0);
+    -fx-max-width: 500px;
+    -fx-spacing: 10px;
+}
+
+.modal-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.modal-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666666;
+}
+
+.modal-dialog .text-field {
+    -fx-border-color: #E0E0E0;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px;
+}
+
+.modal-dialog .text-field:focused {
+    -fx-border-color: #D3A15A; /* Cor de destaque da imagem de edição */
+}
+
+.close-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 16px;
+    -fx-cursor: hand;
+}
+
+.primary-button {
+    -fx-background-color: #D3A15A;
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #CCCCCC;
+    -fx-border-radius: 5px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.delete-button {
+    -fx-background-color: #D9534F; /* Tom de vermelho */
+    -fx-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.alert-success {
+    -fx-background-color: #D4EDDA; /* Light green */
+    -fx-border-color: #28A745; /* Darker green */
+}
+
+.alert-info {
+    -fx-background-color: #CCE5FF; /* Light blue */
+    -fx-border-color: #007BFF; /* Darker blue */
+}
+
+.alert-error {
+    -fx-background-color: #F8D7DA; /* Light red */
+    -fx-border-color: #DC3545; /* Darker red */
+}
