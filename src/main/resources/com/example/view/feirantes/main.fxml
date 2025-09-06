@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<VBox prefHeight="768.0" prefWidth="1366.0" styleClass="root" stylesheets="/styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controller.MainController">
+   
+   <VBox prefHeight="200.0" prefWidth="100.0" spacing="20.0" styleClass="main-content" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+         </padding>
+         <Label styleClass="title" text="Pesquisa de Feirantes" />
+         <Label styleClass="subtitle" text="Encontre feirantes por nome, contato ou feira que participam." />
+         <VBox spacing="10">
+            <Label text="Pesquisar por:" />
+            <HBox spacing="10">
+               <fx:define>
+                  <ToggleGroup fx:id="searchTypeGroup" />
+               </fx:define>
+               <RadioButton text="CGM" toggleGroup="$searchTypeGroup" fx:id="cgmRadioButton" selected="true" />
+               <RadioButton text="Nome Feirante" toggleGroup="$searchTypeGroup" fx:id="nomeFeiranteRadioButton" />
+               <RadioButton text="Banca" toggleGroup="$searchTypeGroup" fx:id="bancaRadioButton" />
+               <RadioButton text="Contato" toggleGroup="$searchTypeGroup" fx:id="contatoRadioButton" />
+            </HBox>
+            <HBox alignment="CENTER_LEFT" spacing="10" styleClass="search-bar">
+               <FontIcon iconLiteral="fas-search" />
+               <TextField fx:id="searchTextField" promptText="Digite sua pesquisa..." HBox.hgrow="ALWAYS" />
+               <Button text="Pesquisar" onAction="#handleSearch" styleClass="primary-button" />
+            </HBox>
+         </VBox>
+         <TilePane fx:id="feirantesGrid" hgap="20" vgap="20" />
+      </VBox>
+   
+</VBox>

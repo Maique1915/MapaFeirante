@@ -1,0 +1,8 @@
+invetario de 11 maquina
+
+<Label text="CGM ou Nome do Feirante" />                                                                                                                │
+ <ComboBox fx:id="feiranteComboBox" editable="true" prefHeight="26.0" prefWidth="520.0" promptText="Digite o nome ou CGM do feirante" HBox.hgrow=        │
+        "ALWAYS" /> 
+
+        os comboboxs que @src/main/java/com/example/controller/feirante_banca/AddFeiranteBancaController.java  e                                                             │
+│   @src/main/java/com/example/controller/feirante_banca/EditFeiranteBancaController.java controlam ainda não estão funcionando     

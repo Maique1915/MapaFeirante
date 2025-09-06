@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<VBox fx:id="rootVBox" prefHeight="768.0" prefWidth="1366.0" styleClass="root" stylesheets="/styles.css" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.controller.DashboardController">
+   <VBox prefHeight="984.0" prefWidth="1366.0" spacing="20.0" styleClass="main-content">
+      <padding>
+         <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+      </padding>
+      <children>
+         <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <children>
+               <VBox HBox.hgrow="ALWAYS">
+                  <children>
+                     <Label styleClass="title" text="Dashboard" />
+                     <Label styleClass="subtitle" text="Visão geral dos dados do sistema." />
+                  </children>
+               </VBox>
+            </children>
+         </HBox>
+         <VBox spacing="20.0">
+                  <children>
+                     <Label styleClass="section-title" text="Quantidades Gerais" />
+                     <GridPane hgap="20" vgap="20">
+                        <padding>
+                           <Insets bottom="10" left="10" right="10" top="10" />
+                        </padding>
+                        <columnConstraints>
+                           <ColumnConstraints percentWidth="50" />
+                           <ColumnConstraints percentWidth="50" />
+                        </columnConstraints>
+                        <children>
+                           <VBox styleClass="card" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                              <children>
+                                 <HBox alignment="TOP_RIGHT">
+                                    <children>
+                                       <Label styleClass="card-title" text="Feirantes" HBox.hgrow="ALWAYS" />
+                                       <FontIcon iconLiteral="fas-users" styleClass="card-icon" />
+                                    </children>
+                                 </HBox>
+                                 <Label fx:id="totalFeirantesLabel" styleClass="card-value" text="0" />
+                                 <Label styleClass="card-subtitle" text="Total de feirantes cadastrados" />
+                              </children>
+                           </VBox>
+                           <VBox styleClass="card" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                              <children>
+                                 <HBox alignment="TOP_RIGHT">
+                                    <children>
+                                       <Label styleClass="card-title" text="Barracas" HBox.hgrow="ALWAYS" />
+                                       <FontIcon iconLiteral="fas-store" styleClass="card-icon" />
+                                    </children>
+                                 </HBox>
+                                 <Label fx:id="totalBancasLabel" styleClass="card-value" text="0" />
+                                 <Label styleClass="card-subtitle" text="Total de barracas cadastradas" />
+                              </children>
+                           </VBox>
+                        </children>
+                        <rowConstraints>
+                           <RowConstraints />
+                        </rowConstraints>
+                     </GridPane>
+                     <HBox spacing="20" VBox.vgrow="ALWAYS">
+                        <children>
+                           
+                           <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                              <children>
+                                 <Label styleClass="section-title" text="Barracas por Feira" />
+                                 <Label styleClass="section-subtitle" text="Quantidade de barracas por feira." />
+                                 <BarChart fx:id="barracasPorFeiraChart" VBox.vgrow="ALWAYS">
+                                    <xAxis>
+                                       <CategoryAxis side="BOTTOM" />
+                                    </xAxis>
+                                    <yAxis>
+                                       <NumberAxis side="LEFT" />
+                                    </yAxis>
+                                 </BarChart>
+                              </children>
+                           </VBox>
+                           <VBox styleClass="card" HBox.hgrow="ALWAYS">
+                              <children>
+                                 <Label styleClass="section-title" text="Diversidade de Produtos Vendidos" />
+                                 <Label styleClass="section-subtitle" text="Distribuição de produtos vendidos." />
+                                 <PieChart fx:id="distribuicaoTerrasChart" VBox.vgrow="ALWAYS" />
+                              </children>
+                           </VBox>
+                        </children>
+                     </HBox>
+                  </children>
+               </VBox>
+      </children>
+   </VBox>
+</VBox>
